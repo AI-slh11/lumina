@@ -20,7 +20,7 @@ Serve `../my-site/dist` with a static web server, e.g. `python -m http.server 80
 ## Features
 
 - Two responsive semantic HTML pages and an editable CSS token system, with keyboard focus, skip link, fluid type, dark theme and reduced-motion styles.
-- Local validation of common markup, basic missing image alt attributes, duplicate IDs, local asset targets and file-size budgets.
+- Local validation of common markup, basic missing image alt attributes, duplicate IDs, local asset and fragment targets and file-size budgets.
 - Build only passes if no errors are reported; output copies your static public files. An existing output directory is never overwritten.
 - Zero third-party runtime dependencies, deterministic reports, machine-readable JSON and tests using Node's built-in runner.
 
@@ -38,7 +38,7 @@ Errors exit with code 1; warnings do not fail the build. `public/` must be an ac
 
 ## Libraries and scope
 
-This is a static-site toolkit, not a fully featured web framework or deployment service. The checker is lightweight and heuristic-driven, **not** an HTML parser, WCAG conformance test or security scanner. It does not execute scripts, validate external URLs, check fragment targets or srcset, or evaluate dynamic DOM behavior. Always test your actual website on real devices, with assistive technology where relevant, before publication. Never serve secrets from public/.
+This is a static-site toolkit, not a fully featured web framework or deployment service. The checker is lightweight and heuristic-driven, **not** an HTML parser, WCAG conformance test or security scanner. Fragment checks resolve same-page and local cross-page `#fragment` links against `id` attributes in local HTML files (percent-encoded fragments are decoded, an empty fragment always passes, and external links are never followed). It does not execute scripts, validate external URLs, check `srcset`, legacy `<a name>` anchors, fragments inside non-HTML files such as SVG, or evaluate dynamic DOM behavior. Always test your actual website on real devices, with assistive technology where relevant, before publication. Never serve secrets from public/.
 
 ## Developer API
 
