@@ -1,0 +1,14 @@
+{
+  "name": "@ai-slh11/lumina",
+  "version": "0.1.0",
+  "description": "Dependency-free CLI for scaffolding, checking and shipping accessible static websites",
+  "type": "module",
+  "bin": {"lumina": "./bin/lumina.js"},
+  "exports": {"." : "./lib/index.js"},
+  "files": ["bin", "lib", "templates", "README.md", "LICENSE", "CHANGELOG.md"],
+  "scripts": {"test": "node --test"},
+  "engines": {"node": ">=20"},
+  "license": "Apache-2.0",
+  "repository": {"type":"git","url":"git+https://github.com/AI-slh11/lumina.git"},
+  "keywords":["static-site","developer-tools","accessibility","html","css","cli"]
+}

@@ -1,0 +1,2 @@
+# Security
+This project is a local static-file toolkit. Do not expose private files in your public directory. Report suspected vulnerabilities privately through GitHub's private vulnerability reporting when available. Include the affected version, reproducible details and impact; do not include real credentials or sensitive data. No response-time or supported-version commitment is implied by this early release.
